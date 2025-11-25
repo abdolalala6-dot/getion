@@ -1,0 +1,263 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║    📦 GESTION STOCK & FACTURATION POUR PME TUNISIENNES                  ║
+║                                                                          ║
+║    VERSION 2.0 COMPLÈTE - Prête pour Production                         ║
+║    Date: Novembre 2025                                                   ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  📋 CONTENU DE L'ARCHIVE                                                 │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✅ Application Python complète avec PyQt6
+✅ Tous les modules fonctionnels (9 modules)
+✅ Base de données SQLite avec données de test
+✅ Documentation complète en français
+✅ PDF professionnels conformes loi tunisienne
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🚀 INSTALLATION RAPIDE (3 ÉTAPES)                                       │
+└──────────────────────────────────────────────────────────────────────────┘
+
+1️⃣  EXTRAIRE L'ARCHIVE
+   
+   Décompressez GestionStock_Facturation_Python_COMPLET.zip
+   dans un dossier de votre choix.
+
+2️⃣  INSTALLER LES DÉPENDANCES
+
+   Windows:
+   --------
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+   Linux/Mac:
+   ----------
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+
+3️⃣  LANCER L'APPLICATION
+
+   python main.py
+
+   OU double-cliquer sur main.py
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🔐 COMPTES DE TEST INCLUS                                               │
+└──────────────────────────────────────────────────────────────────────────┘
+
+👨‍💼 ADMINISTRATEUR
+   Login:        admin
+   Mot de passe: admin123
+   Accès:        Tous les modules + Gestion utilisateurs
+
+👤 VENDEUR
+   Login:        vendeur
+   Mot de passe: vendeur123
+   Accès:        Tous les modules sauf Gestion utilisateurs
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  📊 DONNÉES DE TEST INCLUSES                                             │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✓ 10 clients tunisiens (SOTUETEC, Ben Salah, TunisiaNet, etc.)
+✓ 15 articles avec prix et stock
+✓ 5 fournisseurs tunisiens
+✓ Utilisateurs admin et vendeur
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  ✨ MODULES DISPONIBLES                                                  │
+└──────────────────────────────────────────────────────────────────────────┘
+
+1. 📊 Tableau de Bord
+   - Statistiques en temps réel
+   - Alertes stock faible
+   - Chiffre d'affaires
+
+2. 📦 Gestion Articles
+   - CRUD complet
+   - Catégories et TVA
+   - Gestion stock
+
+3. 👥 Gestion Clients
+   - Informations complètes
+   - N.I.F. et R.I.B.
+   - Remises personnalisées
+
+4. 📄 Facturation
+   - Création factures
+   - PDF professionnel
+   - Suivi paiements
+
+5. 📋 Devis
+   - Création devis
+   - Conversion en facture
+   - PDF professionnel
+
+6. 🏭 Fournisseurs ⭐ NOUVEAU
+   - Gestion complète
+   - Coordonnées et contacts
+   - Délais de livraison
+
+7. 💳 Règlements ⭐ NOUVEAU
+   - Suivi des paiements
+   - Modes de paiement
+   - Mise à jour statuts
+
+8. 📈 Mouvements Stock ⭐ NOUVEAU
+   - Entrées de stock
+   - Sorties de stock
+   - Historique complet
+
+9. ⚙️ Utilisateurs ⭐ NOUVEAU
+   - Gestion comptes (admin)
+   - Rôles et permissions
+   - Sécurité renforcée
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  📄 DOCUMENTATION DISPONIBLE                                             │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Dans le dossier extrait, consultez:
+
+📖 README.md                    - Vue d'ensemble du projet
+📖 INSTALLATION.md              - Guide d'installation détaillé
+📖 DEMARRAGE_RAPIDE.txt         - Démarrage en 3 étapes
+📖 LIVRAISON_FINALE.md          - Documentation complète ⭐ IMPORTANT
+📖 PROJET_RECAP.md              - Récapitulatif technique
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  ⚖️  CONFORMITÉ LÉGALE TUNISIENNE                                        │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✅ TVA: 19% (standard), 7% (réduit), 0% (exonéré)
+✅ Format N.I.F.: 12345678/A/M/000
+✅ Format R.I.B.: TN59 0001 2345 6789 0123 4567 89
+✅ Devise: TND (Dinar Tunisien)
+✅ PDF: Toutes mentions légales obligatoires
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🎨 NOUVEAUTÉS VERSION 2.0                                               │
+└──────────────────────────────────────────────────────────────────────────┘
+
+⭐ Module Fournisseurs complet
+⭐ Module Devis avec conversion facture
+⭐ Module Règlements et suivi paiements
+⭐ Module Mouvements Stock (entrée/sortie)
+⭐ Module Gestion Utilisateurs (admin)
+⭐ PDF professionnel avec design moderne
+⭐ Migrations automatiques base de données
+⭐ Navigation complète tous modules
+⭐ Dialogs complets pour tous les formulaires
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🔧 CONFIGURATION REQUISE                                                │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Système:   Windows 10/11, Linux, macOS
+Python:    3.10 ou supérieur
+RAM:       4 GB minimum
+Disque:    500 MB libres
+Écran:     1280x720 minimum
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  📂 STRUCTURE DU PROJET                                                  │
+└──────────────────────────────────────────────────────────────────────────┘
+
+GestionStock_Facturation_Python/
+├── main.py                     ← Point d'entrée
+├── config.py                   ← Configuration
+├── requirements.txt            ← Dépendances
+├── db/                         ← Base de données
+├── services/                   ← Logique métier
+├── ui/                         ← Interface utilisateur
+│   ├── dialogs/               ← Formulaires de saisie
+│   └── widgets/               ← Composants UI
+├── utils/                      ← Utilitaires
+├── resources/                  ← Ressources (icônes, etc.)
+└── logs/                       ← Logs application
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🎯 PREMIER DÉMARRAGE                                                    │
+└──────────────────────────────────────────────────────────────────────────┘
+
+1. L'application crée automatiquement gestion_stock.db
+2. Les migrations s'exécutent automatiquement
+3. Les données de test sont insérées
+4. L'écran de connexion s'affiche
+5. Utilisez admin/admin123 pour vous connecter
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  💡 CONSEILS D'UTILISATION                                               │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✓ Commencez par explorer le tableau de bord
+✓ Consultez les clients et articles de test
+✓ Créez votre première facture
+✓ Générez un PDF pour voir le rendu
+✓ Testez les entrées/sorties de stock
+✓ Explorez tous les modules via les onglets
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🐛 DÉPANNAGE                                                            │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Problème: "Module PyQt6 not found"
+Solution: pip install PyQt6
+
+Problème: "Permission denied"
+Solution: Lancer avec droits administrateur
+
+Problème: Base de données corrompue
+Solution: Supprimer gestion_stock.db et relancer
+
+Problème: Erreur d'import
+Solution: Vérifier que venv est activé
+
+Logs disponibles dans: logs/app.log
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  📞 SUPPORT                                                              │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Pour toute question ou problème:
+
+1. Consultez LIVRAISON_FINALE.md (documentation complète)
+2. Vérifiez logs/app.log pour erreurs
+3. Consultez README.md pour aide générale
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  ✅ CHECKLIST AVANT UTILISATION                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+[ ] Python 3.10+ installé
+[ ] Archive extraite
+[ ] Environnement virtuel créé
+[ ] Dépendances installées (pip install -r requirements.txt)
+[ ] Application lancée (python main.py)
+[ ] Connexion réussie avec admin/admin123
+[ ] Documentation lue (LIVRAISON_FINALE.md)
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  🎉 PRÊT À UTILISER !                                                    │
+└──────────────────────────────────────────────────────────────────────────┘
+
+L'application est 100% fonctionnelle et prête pour production.
+
+Tous les modules demandés sont implémentés:
+✅ Articles, Clients, Fournisseurs
+✅ Factures, Devis, Règlements
+✅ Stock (entrées/sorties)
+✅ Utilisateurs, Audit
+✅ PDF professionnels
+
+Bon usage ! 🚀
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  Développé avec ❤️  pour les PME Tunisiennes                            ║
+║  Version 2.0 - Novembre 2025                                             ║
+╚══════════════════════════════════════════════════════════════════════════╝
