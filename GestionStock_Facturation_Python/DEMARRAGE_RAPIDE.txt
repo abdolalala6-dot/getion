@@ -1,0 +1,224 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║           📦 GESTION STOCK & FACTURATION - DÉMARRAGE RAPIDE 🚀              ║
+║                    Pour PME Tunisiennes 🇹🇳                                  ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════
+  INSTALLATION EN 3 ÉTAPES
+═══════════════════════════════════════════════════════════════════════════════
+
+1️⃣  INSTALLER PYTHON
+   ───────────────────
+   • Télécharger Python 3.8+ depuis : https://www.python.org/downloads/
+   • Cocher "Add Python to PATH" lors de l'installation ✅
+   • Vérifier : ouvrir cmd et taper "python --version"
+
+2️⃣  INSTALLER LES DÉPENDANCES
+   ──────────────────────────
+   • Ouvrir un terminal dans ce dossier
+   • Exécuter : pip install -r requirements.txt
+   • Attendre la fin de l'installation (2-3 minutes)
+
+3️⃣  LANCER L'APPLICATION
+   ─────────────────────
+   • Exécuter : python main.py
+   • L'application s'ouvre automatiquement ! 🎉
+
+═══════════════════════════════════════════════════════════════════════════════
+  CONNEXION AVEC COMPTES TEST
+═══════════════════════════════════════════════════════════════════════════════
+
+👤 ADMINISTRATEUR
+   ─────────────
+   Identifiant : admin
+   Mot de passe : admin123
+   Accès : Complet (tous les modules)
+
+👥 VENDEUR 1
+   ─────────
+   Identifiant : vendeur
+   Mot de passe : vendeur123
+   Accès : Ventes uniquement
+
+👥 VENDEUR 2
+   ─────────
+   Identifiant : ventes
+   Mot de passe : ventes123
+   Accès : Ventes uniquement
+
+═══════════════════════════════════════════════════════════════════════════════
+  DONNÉES PRÉ-CHARGÉES
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ 10 clients tunisiens (Tunis, Sfax, Sousse...)
+✅ 15 articles avec prix TND
+✅ Base de données SQLite configurée
+✅ Système d'audit activé
+✅ Génération PDF prête
+
+═══════════════════════════════════════════════════════════════════════════════
+  FONCTIONNALITÉS PRINCIPALES
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 TABLEAU DE BORD
+   • Statistiques en temps réel
+   • Alertes stock faible
+   • Chiffre d'affaires
+
+📦 GESTION ARTICLES
+   • Ajouter/Modifier/Supprimer
+   • Catégories personnalisées
+   • TVA tunisienne (19%, 7%, 0%)
+   • Alertes stock minimum
+
+👥 GESTION CLIENTS
+   • Coordonnées complètes
+   • N.I.F. et R.I.B. tunisiens
+   • Remises personnalisées
+   • Délais de paiement
+
+📄 GESTION FACTURES
+   • Numérotation automatique
+   • Génération PDF conforme loi tunisienne
+   • Calculs TVA automatiques
+   • Suivi des paiements
+
+═══════════════════════════════════════════════════════════════════════════════
+  STRUCTURE DES FICHIERS
+═══════════════════════════════════════════════════════════════════════════════
+
+GestionStock_Facturation_Python/
+├── 🚀 main.py                     ← LANCER L'APPLICATION
+├── ⚙️  config.py                   ← Configuration
+├── 📦 requirements.txt            ← Dépendances Python
+├── 📖 README.md                   ← Documentation complète
+├── 📥 INSTALLATION.md             ← Guide d'installation détaillé
+│
+├── 💾 db/                         ← Base de données
+│   ├── database.py               ← Service BD SQLite
+│   ├── models.py                 ← Modèles de données
+│   └── gestion_stock.db          ← BD (créée automatiquement)
+│
+├── 🖥️  ui/                         ← Interface graphique PyQt6
+│   ├── login_form.py             ← Formulaire connexion
+│   ├── main_form.py              ← Fenêtre principale
+│   ├── dashboard_form.py         ← Tableau de bord
+│   ├── articles_form.py          ← Gestion articles
+│   ├── clients_form.py           ← Gestion clients
+│   ├── factures_form.py          ← Gestion factures
+│   ├── dialogs/                  ← Dialogues ajout/modif
+│   └── widgets/                  ← Composants réutilisables
+│
+├── 🔧 services/                   ← Services métier
+│   ├── auth_service.py           ← Authentification
+│   ├── facturation_service.py    ← Calculs factures
+│   ├── pdf_service.py            ← Génération PDF
+│   ├── stock_service.py          ← Gestion stock
+│   └── audit_service.py          ← Traçabilité
+│
+├── 🛠️  utils/                      ← Utilitaires
+│   ├── logger.py                 ← Configuration logs
+│   └── helpers.py                ← Fonctions utiles
+│
+├── 📁 logs/                       ← Logs applicatifs
+├── 📁 factures/                   ← PDF générés
+└── 📁 backups/                    ← Sauvegardes auto
+
+═══════════════════════════════════════════════════════════════════════════════
+  COMMANDES UTILES
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 Lancer l'application
+   python main.py
+
+📦 Installer les dépendances
+   pip install -r requirements.txt
+
+🏗️  Créer un exécutable Windows
+   python build.py
+
+🔍 Vérifier les logs
+   type logs\app.log         (Windows)
+   cat logs/app.log          (Linux/Mac)
+
+💾 Sauvegarder la base de données
+   copy db\gestion_stock.db db\backup_YYYYMMDD.db
+
+═══════════════════════════════════════════════════════════════════════════════
+  DÉPANNAGE RAPIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+❌ "Python n'est pas reconnu"
+   → Réinstaller Python en cochant "Add to PATH"
+
+❌ "No module named 'PyQt6'"
+   → Exécuter : pip install -r requirements.txt
+
+❌ L'application ne se lance pas
+   → Vérifier les logs : logs/app.log
+   → Réinstaller : pip install -r requirements.txt --force-reinstall
+
+❌ Erreur base de données
+   → Supprimer db/gestion_stock.db et relancer (recréation auto)
+
+❌ PDF non générés
+   → Créer le dossier : mkdir factures
+   → Vérifier : pip install reportlab
+
+═══════════════════════════════════════════════════════════════════════════════
+  CONFORMITÉ TUNISIENNE 🇹🇳
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ TVA tunisienne
+   • 19% : Taux standard
+   • 7%  : Taux réduit
+   • 0%  : Exempté
+
+✅ Documents légaux
+   • N.I.F. (8 chiffres + lettres)
+   • R.I.B. bancaire tunisien
+   • Factures conformes aux normes
+
+✅ Monnaie
+   • Tous les prix en TND (Dinar Tunisien)
+   • Format : 1 234.567 TND
+
+═══════════════════════════════════════════════════════════════════════════════
+  SUPPORT ET AIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+📖 Documentation complète : README.md
+📥 Guide installation : INSTALLATION.md
+📝 Logs détaillés : logs/app.log
+📧 Support : contact@techpro.tn
+
+═══════════════════════════════════════════════════════════════════════════════
+  PROCHAINES ÉTAPES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. ✅ Connectez-vous avec "admin" / "admin123"
+2. 📊 Explorez le tableau de bord
+3. 📦 Consultez les articles pré-chargés
+4. 👥 Consultez les clients pré-chargés
+5. 📄 Créez votre première facture
+6. 🖨️  Générez votre premier PDF
+
+═══════════════════════════════════════════════════════════════════════════════
+  SÉCURITÉ
+═══════════════════════════════════════════════════════════════════════════════
+
+🔐 Mots de passe hashés (SHA256 + salt)
+⏱️  Session timeout : 30 minutes
+📝 Audit log complet
+👥 Gestion des rôles et permissions
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    ✨ Bonne utilisation ! ✨
+
+        Développé avec ❤️  pour les PME Tunisiennes
+                 © 2025 TechPro Solutions
+
+═══════════════════════════════════════════════════════════════════════════════
